@@ -27,5 +27,5 @@ Paste a social media opinion you think is wrong, and the bot replies with a fact
 ## My favourite gif
 
 <p align="center">
-  <img src="images/cooling-towers.webp" alt="Three cartoon cooling towers with faces: one with arms crossed, one waving, one sipping a cup of tea" width="640" />
+  <img src="images/cooling-towers.gif" alt="Three cartoon cooling towers with faces: one with arms crossed, one waving, one sipping a cup of tea" width="640" />
 </p>
