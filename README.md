@@ -24,7 +24,7 @@ Paste a social media opinion you think is wrong, and the bot replies with a fact
   <img src="images/climate-chat.webp" alt="Climate sceptic chat bot: a comment form over an illustrated landscape of farmland, traffic and a power station" width="720" />
 </a>
 
-
+## My favourite gif
 
 <p align="center">
   <img src="images/cooling-towers.webp" alt="Three cartoon cooling towers with faces: one with arms crossed, one waving, one sipping a cup of tea" width="640" />
