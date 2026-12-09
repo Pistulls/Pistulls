@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Peter Lester 👋
 
-<!--
-**Pistulls/Pistulls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Software Engineer** from UK 🇬🇧
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,py,dotnet,cs,java&perline=10" alt="TypeScript, JavaScript, React, Node.js, Python, .NET, C#, Java" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,elasticsearch,git,github,idea&perline=10" alt="AWS, Terraform, Docker, GitHub Actions, Elasticsearch, Git, GitHub,JetBrains" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 😳 About me
+
+My profile website **[profile.peterlester.dev](https://profile.peterlester.dev)**
+
+## 🛠️ Projects
+
+### [Climate sceptic chat bot](https://climate-chat.peterlester.dev/)
+
+This is a small project I undertook to learn RAG and Vector databases.
+
+Paste a social media opinion you think is wrong, and the bot replies with a factual answer based on reliable sources, matched to the platform and tone you choose.
+
+<a href="https://climate-chat.peterlester.dev/">
+  <img src="images/climate-chat.webp" alt="Climate sceptic chat bot: a comment form over an illustrated landscape of farmland, traffic and a power station" width="720" />
+</a>
+
+
+
+<p align="center">
+  <img src="images/cooling-towers.webp" alt="Three cartoon cooling towers with faces: one with arms crossed, one waving, one sipping a cup of tea" width="640" />
+</p>
