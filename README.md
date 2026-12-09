@@ -12,8 +12,7 @@
 
 My profile website **[profile.peterlester.dev](https://profile.peterlester.dev)**
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pistulls&theme=tokyonight" alt="mystreak"/>
-
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=pistulls&theme=dayfox&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
 ## 🛠️ Projects
 
 ### [Climate sceptic chat bot](https://climate-chat.peterlester.dev/)
