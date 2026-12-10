@@ -12,7 +12,6 @@
 
 My profile website **[profile.peterlester.dev](https://profile.peterlester.dev)**
 
-
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img src="https://github-readme-streak-stats.herokuapp.com?user=pistulls&theme=prussian&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat" alt="GitHub Streak" />
@@ -30,6 +29,14 @@ Paste a social media opinion you think is wrong, and the bot replies with a fact
 
 <a href="https://climate-chat.peterlester.dev/">
   <img src="images/climate-chat.webp" alt="Climate sceptic chat bot: a comment form over an illustrated landscape of farmland, traffic and a power station" width="720" />
+</a>
+
+### [Electric vehicles UX](https://peterlester.dev/projects/electric-vehicles-ux)
+
+A UX project exploring the experience of owning and using electric vehicles.
+
+<a href="https://peterlester.dev/projects/electric-vehicles-ux">
+  <img src="images/electriccar.png" alt="Electric vehicles UX project" width="480" />
 </a>
 
 ## My favourite gif
