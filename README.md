@@ -28,7 +28,7 @@ This is a small project I undertook to learn RAG and Vector databases.
 Paste a social media opinion you think is wrong, and the bot replies with a factual answer based on reliable sources, matched to the platform and tone you choose.
 
 <a href="https://climate-chat.peterlester.dev/">
-  <img src="images/climate-chat.webp" alt="Climate sceptic chat bot: a comment form over an illustrated landscape of farmland, traffic and a power station" width="720" />
+  <img src="images/climate-chat.png" alt="Climate sceptic chat bot: a comment form over an illustrated landscape of farmland, traffic and a power station" width="720" />
 </a>
 
 ### [Electric vehicles UX](https://peterlester.dev/projects/electric-vehicles-ux)
